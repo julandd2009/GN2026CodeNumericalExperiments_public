@@ -9,15 +9,15 @@ pip install -r requirements.txt
 
 # **Numerical experiments**
 
-Run:
+Open CodeNumericalExperiments_public.ipynb in Google Colab or Jupyter Notebook and execute all cells sequentially.
 
-python CodeNumericalExperiments.py
-
-The script reproduces the numerical experiments presented in Section 4 of the paper:
+The notebook reproduces the numerical experiments presented in Section 4 of the paper:
 - Section 4.1: Multiplicative case.
 - Section 4.2: Non-multiplicative case.
 - Section 4.3.1: Sensitivity to the rationality parameter.
 - Section 4.3.2: Sensitivity to the budget constraint.
+
+The numerical experiments are self-contained and require no external datasets.
 
 # **Reproducibility**
 
