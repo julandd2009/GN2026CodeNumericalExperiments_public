@@ -1,12 +1,6 @@
 # GN2026CodeNumericalExperiments_public
 This repository contains the Python implementation of the numerical experiments presented in the accompanying paper, "Mean-Field Incentive Mechanism Design under Adverse Selection and Bounded Rationality".
 
-# **Installation**
-
-Install the required dependencies:
-
-pip install -r requirements.txt
-
 # **Numerical experiments**
 
 Open CodeNumericalExperiments_public.ipynb in Google Colab or Jupyter Notebook and execute all cells sequentially.
