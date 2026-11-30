@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+
+# Private configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Generated results
+results/
+figures/
+*.pkl
+*.pt
+*.pth
